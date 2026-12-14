@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>President Elpidio Quirino National High School (PEQNHS)</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="school-brand">
+            <img src="images (8).jpeg" alt="PEQNHS School Logo">
+
+            <div>
+                <h1>President Elpidio Quirino National High School</h1>
+                <p>PEQNHS | San Agustin East, Agoo, La Union</p>
+            </div>
+        </div>
+
+        <a class="school-link" href="https://peqnhsagoo.wordpress.com" target="_blank">
+            Visit Official School Website
+        </a>
+    </header>
+
+    <main>
+
+        <section id="notices">
+            <div class="section-heading">
+                <span class="eyebrow">STAY UPDATED</span>
+                <h2>School Notices</h2>
+                <p>Stay informed about the latest announcements and updates from our school.</p>
+            </div>
+
+            <article class="notice featured">
+                <span class="tag">Latest Announcement</span>
+                <h3>Library Hours Extended</h3>
+                <p>The school library will remain open longer to give students more time to study and prepare for their academic activities.</p>
+            </article>
+
+            <article class="notice">
+                <h3>Library Hours Extended</h3>
+
+                <p class="meta">
+                    <time datetime="2026-10-12">12 October 2026</time>
+                    <span class="tag">Academic</span>
+                </p>
+
+                <p>The library stays open until 9 PM during midterm week.</p>
+            </article>
+        </section>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#notices">Notices</a></li>
+                <li><a href="#deadlines">Deadlines</a></li>
+                <li><a href="#submit">Post a Notice</a></li>
+            </ul>
+        </nav>
+
+        <section id="deadlines">
+            <div class="section-heading">
+                <span class="eyebrow">IMPORTANT DATES</span>
+                <h2>Upcoming Deadlines</h2>
+                <p>Keep track of important school activities and schedules.</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <caption>Deadlines This Month</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Activity</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Enrolment Ends</td>
+                            <td>20 January</td>
+                        </tr>
+
+                        <tr>
+                            <td>Programming Contest Registration</td>
+                            <td>25 January</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="submit">
+            <div class="section-heading">
+                <span class="eyebrow">SHARE AN UPDATE</span>
+                <h2>Post a Notice</h2>
+                <p>Submit an announcement or important information for the school community.</p>
+            </div>
+
+            <form action="#" method="post">
+
+                <p>
+                    <label for="title">Notice Title</label>
+                    <input type="text" id="title" name="title"
+                    placeholder="Enter notice title" required maxlength="100">
+                </p>
+
+                <p>
+                    <label for="category">Category</label>
+                    <select id="category" name="category">
+                        <option value="academic">Academic</option>
+                        <option value="event">Event</option>
+                        <option value="general">General</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="date">Date</label>
+                    <input type="date" id="date" name="date">
+                </p>
+
+                <p>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"
+                    placeholder="Write your announcement here..." required></textarea>
+                </p>
+
+                <p>
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email"
+                    placeholder="Enter your email address" required>
+                </p>
+
+                <button type="submit">Submit Notice</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>President Elpidio Quirino National High School</h3>
+        <p>San Agustin East, Agoo, 2504 La Union, Philippines</p>
+        <p class="copyright">© 2026 PEQNHS. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
